@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="form">
+        <div class="title">Bienvenido</div>
+
+        <div class="subtitle">Pon los datos de la tarea para cargarla</div>
+
+        <div class="input-container ic1">
+            <input id="titulo" class="input" type="text" placeholder="Nombre Tarea" />
+            <label for="titulo" class="placeholder"></label>
+        </div>
+        
+        <div class="input-container ic2">
+            <input id="des" class="input" type="text" placeholder="Descripcion" />
+            <label for="des" class="placeholder"></label>
+        </div>
+
+        <div class="input-container ic2">
+            <select id="completo" class="input">
+                <option value="Completo">Completo</option>
+                <option value="No Completo">No Completo</option>
+            </select>
+            <label for="completo" class="placeholder"></>
+        </div>
+
+        <button type="text" class="submit" onclick="Cargar()">Cargar</button>
+      </div>
+
+      <div id="contenedor" class="lista">
+        
+      </div>
+
+    </div>
+<script src="script.js"></script>
+
+</body>
+</html>
